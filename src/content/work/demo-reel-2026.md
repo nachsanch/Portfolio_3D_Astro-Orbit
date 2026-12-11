@@ -18,16 +18,14 @@ order: 1
 featured: true
 ---
 
-<div style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; display: flex; justify-content: center; padding: 3rem 0 5rem 0;">
-  <div style="width: min(1080px, 90vw);">
-    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
-      <iframe
-        src="https://player.vimeo.com/video/1157507422"
-        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-        allow="autoplay; fullscreen; picture-in-picture"
-        allowfullscreen
-        title="3D Animation Demo Reel"
-      ></iframe>
-    </div>
+<div style="width: min(1080px, calc(100vw - 2 * var(--gutter, 24px))); margin-top: 3rem; margin-bottom: 5rem; margin-left: calc((100vw - 100%) / 2 - var(--gutter, 24px));">
+  <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
+    <iframe
+      src="https://player.vimeo.com/video/1157507422"
+      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen
+      title="3D Animation Demo Reel"
+    ></iframe>
   </div>
 </div>
