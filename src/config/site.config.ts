@@ -24,73 +24,69 @@ export interface SiteConfig {
     google?: string;
     bing?: string;
   };
-  /**
-   * Branding configuration
-   * Logo files: Replace SVGs in src/assets/branding/
-   * Favicon: Replace in public/favicon.svg
-   */
   branding: {
-    /** Logo alt text for accessibility */
     logo: {
       alt: string;
     };
-    /** Favicon path (lives in public/) */
     favicon: {
       svg: string;
     };
-    /** Theme colors for manifest and browser UI */
     colors: {
-      /** Browser toolbar color (hex) */
       themeColor: string;
-      /** PWA splash screen background (hex) */
       backgroundColor: string;
     };
   };
-  /** Human-readable location — used in the footer and on the contact page. */
   location: string;
-  /** Phone in dialable form, for tel: links. */
   phoneHref: string;
-  /** WhatsApp chat link (wa.me). Offered instead of a phone call: messages
-   *  arrive from everywhere, and nobody is expected to ring. */
   whatsapp: string;
-  /** The two-character wordmark the whole identity leans on. */
   mark: string;
-
 }
 
 const siteConfig: SiteConfig = {
-  // Demo details: the fictive designer Alex Morgan. Put your own here.
-  name: 'Alex Morgan',
+  // 1. Tu nombre completo o artístico
+  name: 'airel muñoz sánchez',
+  
+  // 2. Breve descripción para buscadores (Google)
   description:
-    'Alex Morgan is an Astro developer in Amsterdam, the Netherlands, building fast & beautiful websites.',
-  url: SITE_URL || 'https://orbit.hansmartens.dev',
+    'Airel´s portfolio, passionate 3D animator and storyteller.',
+    
+  // 3. Tu URL provisional de Vercel (cuando compres tu dominio, la cambias aquí)
+  url: SITE_URL || 'https://portfolio-3-d-astro-orbit-g9toiheuq-portfolio-ams.vercel.app',
   ogImage: '/og-default.png',
-  author: 'Alex Morgan',
-  email: 'hello@example.com',
+  author: 'Airel',
+  
+  // 4. Tu correo electrónico de contacto
+  email: 'airelanimation@gmail.com',
   phoneHref: '',
-  // A wa.me link (https://wa.me/<number>) shows a WhatsApp button on the
-  // contact page, in the sign-off and in the footer; empty hides them.
+  
+  // 5. Opcional: pon 'https://wa.me/34600000000' (con prefijo de país sin el +) si quieres botón de WhatsApp, o déjalo vacío ''
   whatsapp: '',
-  location: 'Amsterdam, the Netherlands',
-  mark: 'am/',
-  // TODO: add the street address to promote Organization schema to
-  // LocalBusiness. Deliberately absent rather than guessed — a wrong postal
-  // address in structured data is worse than none at all.
-  // Feeds Organization.sameAs in the JSON-LD.
-  socialLinks: ['https://www.linkedin.com/', 'https://github.com/'],
+  
+  // 6. Tu ciudad y país
+  location: 'Madrid, Spain',
+  
+  // 7. Tus dos iniciales seguidas de una barra (es el logo animado arriba a la izquierda)
+  mark: 'ams/',
+  
+  // 8. Tus redes sociales o plataformas de portfolio (añade o quita enlaces entre comillas)
+  socialLinks: [
+    'https://vimeo.com/1157507422',
+    'https://www.artstation.com/',
+    'https://www.instagram.com/airnimation/',
+    'https://www.linkedin.com/in/airel-mu%C3%B1oz-s%C3%A1nchez-b9a775137/',
+  ],
   verification: {
     google: GOOGLE_SITE_VERIFICATION,
     bing: BING_SITE_VERIFICATION,
   },
   branding: {
     logo: {
-      alt: 'Alex Morgan',
+      alt: 'Airel',
     },
     favicon: {
       svg: '/favicon.svg',
     },
     colors: {
-      // Ice — the page ground, so browser chrome matches the site.
       themeColor: '#eef2f4',
       backgroundColor: '#eef2f4',
     },
