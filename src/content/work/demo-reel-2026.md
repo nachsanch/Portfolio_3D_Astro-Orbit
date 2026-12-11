@@ -18,7 +18,7 @@ order: 1
 featured: true
 ---
 
-<div style="width: 100%; margin: 3rem auto 5rem auto;">
+<div style="width: 100%; margin: 1.5rem auto 2.5rem auto;">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
     <iframe
       src="https://player.vimeo.com/video/1157507422"
