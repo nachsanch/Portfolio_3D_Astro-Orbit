@@ -18,7 +18,7 @@ order: 1
 featured: true
 ---
 
-<div style="width: min(1080px, calc(100vw - 2 * var(--gutter, 24px))); margin-top: 3rem; margin-bottom: 5rem; margin-left: calc((100vw - 100%) / 2 - var(--gutter, 24px));">
+<div style="width: min(1080px, 90vw); margin-top: 3rem; margin-bottom: 5rem; margin-left: calc((100vw - min(1080px, 90vw)) / 2 - var(--gutter, 24px));">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
     <iframe
       src="https://player.vimeo.com/video/1157507422"
