@@ -13,12 +13,12 @@ challenge: "This reel brings together my latest character animation work, focusi
 sections:
   - label: "Shot Breakdown & Workflow"
     text: "Every shot starts with video reference, thumbnailing and strong key poses during the blocking stage to establish clear timing and emotional intention.\n\nFrom there, I refine arcs, weight shifts, overlapping action and subtle facial expressions to bring each character to life."
-technologies: ["Autodesk Maya", "Blender", "Premiere Pro", "SyncSketch"]
+technologies: ["Autodesk Maya", "Blender", "Unreal Engine", "Houdini"]
 order: 1
 featured: true
 ---
 
-<div style="width: min(1080px, 90vw); margin-top: 3rem; margin-bottom: 5rem; margin-left: calc((100vw - min(1080px, 90vw)) / 2 - var(--gutter, 24px));">
+<div style="width: min(1080px, 90vw); margin-top: 3rem; margin-bottom: 5rem; margin-left: calc((100vw - min(1080px, 90vw)) / 2 - var(--gutter));">
   <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;">
     <iframe
       src="https://player.vimeo.com/video/1157507422"
